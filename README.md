@@ -13,7 +13,8 @@ A mobile-first gamified coding challenge app built with **Next.js 14**, **TypeSc
 - ⌨️ **Custom code keyboard** — phone-optimised keys (`=>`, `===`, `.map()`, etc.)
 - 📱 **Keyboard toggle** — switch between code keys and normal phone keyboard
 - 💡 **Hints on demand** — reveal a hint without spoiling the solution
-- ✅ **10 real challenges** — JS, Strings, Arrays, Algorithms
+- ✅ **50 mobile-friendly challenges** — JS, Strings, Arrays, Algorithms
+- 📲 **Installable PWA** — offline shell + on-device data persistence
 
 ## Project Structure
 
@@ -64,10 +65,10 @@ Open [http://localhost:3000](http://localhost:3000) on your phone or browser.
 
 - [ ] Leaderboards
 - [ ] Friend system
-- [ ] Daily challenge rotation
+- [x] Daily challenge rotation
 - [ ] Achievement badges
 - [ ] Python challenge support
-- [ ] Offline PWA support
+- [x] Offline PWA support
 
 ## Tech Stack
 
