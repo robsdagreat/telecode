@@ -1,0 +1,966 @@
+[
+  {
+    "id": 1,
+    "emoji": "➕",
+    "title": "Sum Two Numbers",
+    "tag": "JS",
+    "difficulty": "easy",
+    "xp": 40,
+    "desc": "Write a function that returns the sum of two numbers.",
+    "hint": "Just use the + operator between a and b.",
+    "code": "function add(a, b) {\n  // your code here\n}",
+    "tests": [
+      { "i": "add(2,3)", "e": "5" },
+      { "i": "add(0,0)", "e": "0" },
+      { "i": "add(-1,1)", "e": "0" }
+    ],
+    "validatorCases": [
+      { "args": [2, 3], "expected": 5 },
+      { "args": [0, 0], "expected": 0 },
+      { "args": [-1, 1], "expected": 0 }
+    ]
+  },
+  {
+    "id": 2,
+    "emoji": "🔄",
+    "title": "Reverse a String",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 55,
+    "desc": "Return the input string reversed.",
+    "hint": "Try split(''), reverse(), join('').",
+    "code": "function reverseStr(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "reverseStr(\"hello\")", "e": "\"olleh\"" },
+      { "i": "reverseStr(\"abc\")", "e": "\"cba\"" }
+    ],
+    "validatorCases": [
+      { "args": ["hello"], "expected": "olleh" },
+      { "args": ["abc"], "expected": "cba" },
+      { "args": [""], "expected": "" }
+    ]
+  },
+  {
+    "id": 3,
+    "emoji": "🔥",
+    "title": "FizzBuzz",
+    "tag": "Classic",
+    "difficulty": "medium",
+    "xp": 90,
+    "desc": "Return Fizz if divisible by 3, Buzz if divisible by 5, FizzBuzz if both, else the number.",
+    "hint": "Check 15 first, then 3, then 5.",
+    "code": "function fizzBuzz(n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "fizzBuzz(3)", "e": "\"Fizz\"" },
+      { "i": "fizzBuzz(5)", "e": "\"Buzz\"" },
+      { "i": "fizzBuzz(15)", "e": "\"FizzBuzz\"" },
+      { "i": "fizzBuzz(7)", "e": "7" }
+    ],
+    "validatorCases": [
+      { "args": [3], "expected": "Fizz" },
+      { "args": [5], "expected": "Buzz" },
+      { "args": [15], "expected": "FizzBuzz" },
+      { "args": [7], "expected": 7 }
+    ]
+  },
+  {
+    "id": 4,
+    "emoji": "🔤",
+    "title": "Count Vowels",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Return the number of vowels in a string (case insensitive).",
+    "hint": "Loop through the string and count aeiou.",
+    "code": "function countVowels(str) {\n  // your code here\n}",
+    "tests": [
+      { "i": "countVowels(\"hello\")", "e": "2" },
+      { "i": "countVowels(\"rhythm\")", "e": "0" },
+      { "i": "countVowels(\"AEIOU\")", "e": "5" }
+    ],
+    "validatorCases": [
+      { "args": ["hello"], "expected": 2 },
+      { "args": ["rhythm"], "expected": 0 },
+      { "args": ["AEIOU"], "expected": 5 }
+    ]
+  },
+  {
+    "id": 5,
+    "emoji": "📈",
+    "title": "Array Maximum",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 65,
+    "desc": "Return the largest number in an array.",
+    "hint": "Math.max(...arr) is fine.",
+    "code": "function maxNum(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "maxNum([1,5,3])", "e": "5" },
+      { "i": "maxNum([-1,-5,-3])", "e": "-1" },
+      { "i": "maxNum([42])", "e": "42" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 5, 3]], "expected": 5 },
+      { "args": [[-1, -5, -3]], "expected": -1 },
+      { "args": [[42]], "expected": 42 }
+    ]
+  },
+  {
+    "id": 6,
+    "emoji": "🎯",
+    "title": "Is Palindrome",
+    "tag": "Strings",
+    "difficulty": "medium",
+    "xp": 100,
+    "desc": "Return true if a string is the same forwards and backwards (ignore case).",
+    "hint": "Lowercase it, reverse it, compare.",
+    "code": "function isPalindrome(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "isPalindrome(\"racecar\")", "e": "true" },
+      { "i": "isPalindrome(\"hello\")", "e": "false" },
+      { "i": "isPalindrome(\"Madam\")", "e": "true" }
+    ],
+    "validatorCases": [
+      { "args": ["racecar"], "expected": true },
+      { "args": ["hello"], "expected": false },
+      { "args": ["Madam"], "expected": true }
+    ]
+  },
+  {
+    "id": 7,
+    "emoji": "🔢",
+    "title": "Fibonacci",
+    "tag": "Algo",
+    "difficulty": "medium",
+    "xp": 120,
+    "desc": "Return the nth Fibonacci number.",
+    "hint": "Use a loop from 0 and 1.",
+    "code": "function fib(n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "fib(0)", "e": "0" },
+      { "i": "fib(6)", "e": "8" },
+      { "i": "fib(10)", "e": "55" }
+    ],
+    "validatorCases": [
+      { "args": [0], "expected": 0 },
+      { "args": [6], "expected": 8 },
+      { "args": [10], "expected": 55 }
+    ]
+  },
+  {
+    "id": 8,
+    "emoji": "🧹",
+    "title": "Remove Duplicates",
+    "tag": "Arrays",
+    "difficulty": "medium",
+    "xp": 110,
+    "desc": "Return a new array with duplicates removed while preserving order.",
+    "hint": "Use Set + spread.",
+    "code": "function removeDups(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "removeDups([1,2,2,3])", "e": "[1,2,3]" },
+      { "i": "removeDups([1,1,1])", "e": "[1]" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 2, 3]], "expected": [1, 2, 3] },
+      { "args": [[1, 1, 1]], "expected": [1] }
+    ]
+  },
+  {
+    "id": 9,
+    "emoji": "🌀",
+    "title": "Flatten One Level",
+    "tag": "Algo",
+    "difficulty": "hard",
+    "xp": 160,
+    "desc": "Flatten a nested array by exactly one level.",
+    "hint": "Use flat(1) or reduce+concat.",
+    "code": "function flattenOne(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "flattenOne([[1,2],[3,[4]]])", "e": "[1,2,3,[4]]" },
+      { "i": "flattenOne([[1],[2]])", "e": "[1,2]" }
+    ],
+    "validatorCases": [
+      { "args": [[[1, 2], [3, [4]]]], "expected": [1, 2, 3, [4]] },
+      { "args": [[[1], [2]]], "expected": [1, 2] }
+    ]
+  },
+  {
+    "id": 10,
+    "emoji": "🔑",
+    "title": "Two Sum",
+    "tag": "Algo",
+    "difficulty": "hard",
+    "xp": 180,
+    "desc": "Given an array and target, return the pair of indices whose values add to target.",
+    "hint": "Use a map of value -> index.",
+    "code": "function twoSum(nums, target) {\n  // your code here\n}",
+    "tests": [
+      { "i": "twoSum([2,7,11,15],9)", "e": "[0,1]" },
+      { "i": "twoSum([3,2,4],6)", "e": "[1,2]" }
+    ],
+    "validatorCases": [
+      { "args": [[2, 7, 11, 15], 9], "expected": [0, 1] },
+      { "args": [[3, 2, 4], 6], "expected": [1, 2] }
+    ]
+  },
+  {
+    "id": 11,
+    "emoji": "✖️",
+    "title": "Multiply Two Numbers",
+    "tag": "JS",
+    "difficulty": "easy",
+    "xp": 40,
+    "desc": "Return the product of two numbers.",
+    "hint": "Use *.",
+    "code": "function multiply(a, b) {\n  // your code here\n}",
+    "tests": [
+      { "i": "multiply(3,4)", "e": "12" },
+      { "i": "multiply(-2,5)", "e": "-10" }
+    ],
+    "validatorCases": [
+      { "args": [3, 4], "expected": 12 },
+      { "args": [-2, 5], "expected": -10 }
+    ]
+  },
+  {
+    "id": 12,
+    "emoji": "➖",
+    "title": "Subtract Two Numbers",
+    "tag": "JS",
+    "difficulty": "easy",
+    "xp": 40,
+    "desc": "Return a minus b.",
+    "hint": "Use -.",
+    "code": "function subtract(a, b) {\n  // your code here\n}",
+    "tests": [
+      { "i": "subtract(10,4)", "e": "6" },
+      { "i": "subtract(3,8)", "e": "-5" }
+    ],
+    "validatorCases": [
+      { "args": [10, 4], "expected": 6 },
+      { "args": [3, 8], "expected": -5 }
+    ]
+  },
+  {
+    "id": 13,
+    "emoji": "📏",
+    "title": "String Length",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return the length of a string.",
+    "hint": "Use .length.",
+    "code": "function strLen(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "strLen(\"cat\")", "e": "3" },
+      { "i": "strLen(\"\")", "e": "0" }
+    ],
+    "validatorCases": [
+      { "args": ["cat"], "expected": 3 },
+      { "args": [""], "expected": 0 }
+    ]
+  },
+  {
+    "id": 14,
+    "emoji": "🔡",
+    "title": "Lowercase String",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return a lowercase version of the string.",
+    "hint": "Use toLowerCase().",
+    "code": "function lower(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "lower(\"HeLLo\")", "e": "\"hello\"" },
+      { "i": "lower(\"CODE\")", "e": "\"code\"" }
+    ],
+    "validatorCases": [
+      { "args": ["HeLLo"], "expected": "hello" },
+      { "args": ["CODE"], "expected": "code" }
+    ]
+  },
+  {
+    "id": 15,
+    "emoji": "🔠",
+    "title": "Uppercase String",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return an uppercase version of the string.",
+    "hint": "Use toUpperCase().",
+    "code": "function upper(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "upper(\"HeLLo\")", "e": "\"HELLO\"" },
+      { "i": "upper(\"code\")", "e": "\"CODE\"" }
+    ],
+    "validatorCases": [
+      { "args": ["HeLLo"], "expected": "HELLO" },
+      { "args": ["code"], "expected": "CODE" }
+    ]
+  },
+  {
+    "id": 16,
+    "emoji": "🧩",
+    "title": "First Character",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return the first character in a string.",
+    "hint": "s[0] works.",
+    "code": "function firstChar(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "firstChar(\"apple\")", "e": "\"a\"" },
+      { "i": "firstChar(\"z\")", "e": "\"z\"" }
+    ],
+    "validatorCases": [
+      { "args": ["apple"], "expected": "a" },
+      { "args": ["z"], "expected": "z" }
+    ]
+  },
+  {
+    "id": 17,
+    "emoji": "🧠",
+    "title": "Last Character",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return the last character in a string.",
+    "hint": "Use s[s.length - 1].",
+    "code": "function lastChar(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "lastChar(\"apple\")", "e": "\"e\"" },
+      { "i": "lastChar(\"go\")", "e": "\"o\"" }
+    ],
+    "validatorCases": [
+      { "args": ["apple"], "expected": "e" },
+      { "args": ["go"], "expected": "o" }
+    ]
+  },
+  {
+    "id": 18,
+    "emoji": "🧱",
+    "title": "Join Words",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 50,
+    "desc": "Join two words with a space between them.",
+    "hint": "word1 + ' ' + word2",
+    "code": "function joinWords(a, b) {\n  // your code here\n}",
+    "tests": [
+      { "i": "joinWords(\"hello\",\"world\")", "e": "\"hello world\"" }
+    ],
+    "validatorCases": [
+      { "args": ["hello", "world"], "expected": "hello world" },
+      { "args": ["good", "job"], "expected": "good job" }
+    ]
+  },
+  {
+    "id": 19,
+    "emoji": "↔️",
+    "title": "Swap Case Pair",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Return two chars swapped in order. Input is always 2 chars.",
+    "hint": "Return s[1] + s[0].",
+    "code": "function swapPair(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "swapPair(\"ab\")", "e": "\"ba\"" },
+      { "i": "swapPair(\"XO\")", "e": "\"OX\"" }
+    ],
+    "validatorCases": [
+      { "args": ["ab"], "expected": "ba" },
+      { "args": ["XO"], "expected": "OX" }
+    ]
+  },
+  {
+    "id": 20,
+    "emoji": "🔍",
+    "title": "Contains Letter",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 50,
+    "desc": "Return true if the string contains the given character.",
+    "hint": "Use includes().",
+    "code": "function containsChar(s, ch) {\n  // your code here\n}",
+    "tests": [
+      { "i": "containsChar(\"hello\",\"e\")", "e": "true" },
+      { "i": "containsChar(\"world\",\"a\")", "e": "false" }
+    ],
+    "validatorCases": [
+      { "args": ["hello", "e"], "expected": true },
+      { "args": ["world", "a"], "expected": false }
+    ]
+  },
+  {
+    "id": 21,
+    "emoji": "🧮",
+    "title": "Array Sum",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 55,
+    "desc": "Return the sum of all numbers in an array.",
+    "hint": "Use reduce.",
+    "code": "function sumArray(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "sumArray([1,2,3])", "e": "6" },
+      { "i": "sumArray([5])", "e": "5" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 3]], "expected": 6 },
+      { "args": [[5]], "expected": 5 }
+    ]
+  },
+  {
+    "id": 22,
+    "emoji": "🧊",
+    "title": "Array First",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return the first element in an array.",
+    "hint": "arr[0]",
+    "code": "function firstItem(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "firstItem([9,8,7])", "e": "9" },
+      { "i": "firstItem([42])", "e": "42" }
+    ],
+    "validatorCases": [
+      { "args": [[9, 8, 7]], "expected": 9 },
+      { "args": [[42]], "expected": 42 }
+    ]
+  },
+  {
+    "id": 23,
+    "emoji": "📦",
+    "title": "Array Last",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return the last element in an array.",
+    "hint": "arr[arr.length - 1]",
+    "code": "function lastItem(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "lastItem([9,8,7])", "e": "7" },
+      { "i": "lastItem([42])", "e": "42" }
+    ],
+    "validatorCases": [
+      { "args": [[9, 8, 7]], "expected": 7 },
+      { "args": [[42]], "expected": 42 }
+    ]
+  },
+  {
+    "id": 24,
+    "emoji": "➕",
+    "title": "Push Value",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Return a new array with x appended at the end.",
+    "hint": "Use [...arr, x].",
+    "code": "function appendValue(arr, x) {\n  // your code here\n}",
+    "tests": [
+      { "i": "appendValue([1,2],3)", "e": "[1,2,3]" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2], 3], "expected": [1, 2, 3] },
+      { "args": [[], 5], "expected": [5] }
+    ]
+  },
+  {
+    "id": 25,
+    "emoji": "✂️",
+    "title": "Remove First",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Return a new array without the first element.",
+    "hint": "Use slice(1).",
+    "code": "function removeFirst(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "removeFirst([1,2,3])", "e": "[2,3]" },
+      { "i": "removeFirst([9])", "e": "[]" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 3]], "expected": [2, 3] },
+      { "args": [[9]], "expected": [] }
+    ]
+  },
+  {
+    "id": 26,
+    "emoji": "📚",
+    "title": "Array Length",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return number of items in array.",
+    "hint": "arr.length",
+    "code": "function arrLen(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "arrLen([1,2,3])", "e": "3" },
+      { "i": "arrLen([])", "e": "0" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 3]], "expected": 3 },
+      { "args": [[]], "expected": 0 }
+    ]
+  },
+  {
+    "id": 27,
+    "emoji": "🧲",
+    "title": "Contains Number",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 50,
+    "desc": "Return true if array contains x.",
+    "hint": "Use includes(x).",
+    "code": "function hasNumber(arr, x) {\n  // your code here\n}",
+    "tests": [
+      { "i": "hasNumber([1,2,3],2)", "e": "true" },
+      { "i": "hasNumber([1,2,3],9)", "e": "false" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 3], 2], "expected": true },
+      { "args": [[1, 2, 3], 9], "expected": false }
+    ]
+  },
+  {
+    "id": 28,
+    "emoji": "↕️",
+    "title": "Sort Numbers Asc",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 70,
+    "desc": "Return a new array sorted in ascending order.",
+    "hint": "Copy first, then sort((a,b)=>a-b).",
+    "code": "function sortAsc(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "sortAsc([3,1,2])", "e": "[1,2,3]" },
+      { "i": "sortAsc([5,-1,0])", "e": "[-1,0,5]" }
+    ],
+    "validatorCases": [
+      { "args": [[3, 1, 2]], "expected": [1, 2, 3] },
+      { "args": [[5, -1, 0]], "expected": [-1, 0, 5] }
+    ]
+  },
+  {
+    "id": 29,
+    "emoji": "🔁",
+    "title": "Reverse Array",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 65,
+    "desc": "Return a new array in reverse order.",
+    "hint": "Copy and reverse.",
+    "code": "function reverseArr(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "reverseArr([1,2,3])", "e": "[3,2,1]" },
+      { "i": "reverseArr([9])", "e": "[9]" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 3]], "expected": [3, 2, 1] },
+      { "args": [[9]], "expected": [9] }
+    ]
+  },
+  {
+    "id": 30,
+    "emoji": "🧷",
+    "title": "Double Each Number",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 65,
+    "desc": "Return a new array where each value is doubled.",
+    "hint": "Use map.",
+    "code": "function doubleAll(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "doubleAll([1,2,3])", "e": "[2,4,6]" },
+      { "i": "doubleAll([0,-1])", "e": "[0,-2]" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 3]], "expected": [2, 4, 6] },
+      { "args": [[0, -1]], "expected": [0, -2] }
+    ]
+  },
+  {
+    "id": 31,
+    "emoji": "✅",
+    "title": "Is Even",
+    "tag": "Classic",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return true if n is even.",
+    "hint": "n % 2 === 0",
+    "code": "function isEven(n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "isEven(4)", "e": "true" },
+      { "i": "isEven(7)", "e": "false" }
+    ],
+    "validatorCases": [
+      { "args": [4], "expected": true },
+      { "args": [7], "expected": false }
+    ]
+  },
+  {
+    "id": 32,
+    "emoji": "🚦",
+    "title": "Positive or Negative",
+    "tag": "Classic",
+    "difficulty": "easy",
+    "xp": 55,
+    "desc": "Return 'positive', 'negative', or 'zero'.",
+    "hint": "Use if / else if.",
+    "code": "function signLabel(n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "signLabel(3)", "e": "\"positive\"" },
+      { "i": "signLabel(-2)", "e": "\"negative\"" },
+      { "i": "signLabel(0)", "e": "\"zero\"" }
+    ],
+    "validatorCases": [
+      { "args": [3], "expected": "positive" },
+      { "args": [-2], "expected": "negative" },
+      { "args": [0], "expected": "zero" }
+    ]
+  },
+  {
+    "id": 33,
+    "emoji": "🔒",
+    "title": "Clamp to 10",
+    "tag": "Classic",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "If n is greater than 10, return 10. Otherwise return n.",
+    "hint": "Math.min(n, 10)",
+    "code": "function clamp10(n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "clamp10(7)", "e": "7" },
+      { "i": "clamp10(50)", "e": "10" }
+    ],
+    "validatorCases": [
+      { "args": [7], "expected": 7 },
+      { "args": [50], "expected": 10 }
+    ]
+  },
+  {
+    "id": 34,
+    "emoji": "🆚",
+    "title": "Larger Number",
+    "tag": "Classic",
+    "difficulty": "easy",
+    "xp": 50,
+    "desc": "Return the larger of two numbers.",
+    "hint": "Math.max(a,b)",
+    "code": "function larger(a, b) {\n  // your code here\n}",
+    "tests": [
+      { "i": "larger(8,3)", "e": "8" },
+      { "i": "larger(-1,-5)", "e": "-1" }
+    ],
+    "validatorCases": [
+      { "args": [8, 3], "expected": 8 },
+      { "args": [-1, -5], "expected": -1 }
+    ]
+  },
+  {
+    "id": 35,
+    "emoji": "🟰",
+    "title": "Equal Check",
+    "tag": "Classic",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return true if a and b are strictly equal.",
+    "hint": "Use ===",
+    "code": "function isEqual(a, b) {\n  // your code here\n}",
+    "tests": [
+      { "i": "isEqual(2,2)", "e": "true" },
+      { "i": "isEqual(2,\"2\")", "e": "false" }
+    ],
+    "validatorCases": [
+      { "args": [2, 2], "expected": true },
+      { "args": [2, "2"], "expected": false }
+    ]
+  },
+  {
+    "id": 36,
+    "emoji": "🎲",
+    "title": "Odd Counter",
+    "tag": "Algo",
+    "difficulty": "easy",
+    "xp": 70,
+    "desc": "Return how many odd numbers are in an array.",
+    "hint": "Filter arr where n % 2 !== 0.",
+    "code": "function countOdd(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "countOdd([1,2,3,4,5])", "e": "3" },
+      { "i": "countOdd([2,4,6])", "e": "0" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 3, 4, 5]], "expected": 3 },
+      { "args": [[2, 4, 6]], "expected": 0 }
+    ]
+  },
+  {
+    "id": 37,
+    "emoji": "📉",
+    "title": "Array Minimum",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 65,
+    "desc": "Return the smallest number in an array.",
+    "hint": "Math.min(...arr)",
+    "code": "function minNum(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "minNum([3,1,9])", "e": "1" },
+      { "i": "minNum([-2,-9,5])", "e": "-9" }
+    ],
+    "validatorCases": [
+      { "args": [[3, 1, 9]], "expected": 1 },
+      { "args": [[-2, -9, 5]], "expected": -9 }
+    ]
+  },
+  {
+    "id": 38,
+    "emoji": "🔢",
+    "title": "Square Number",
+    "tag": "JS",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return n squared.",
+    "hint": "n * n",
+    "code": "function square(n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "square(4)", "e": "16" },
+      { "i": "square(-3)", "e": "9" }
+    ],
+    "validatorCases": [
+      { "args": [4], "expected": 16 },
+      { "args": [-3], "expected": 9 }
+    ]
+  },
+  {
+    "id": 39,
+    "emoji": "🧯",
+    "title": "Absolute Value",
+    "tag": "JS",
+    "difficulty": "easy",
+    "xp": 45,
+    "desc": "Return the absolute value of n.",
+    "hint": "Math.abs(n)",
+    "code": "function absVal(n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "absVal(-8)", "e": "8" },
+      { "i": "absVal(3)", "e": "3" }
+    ],
+    "validatorCases": [
+      { "args": [-8], "expected": 8 },
+      { "args": [3], "expected": 3 }
+    ]
+  },
+  {
+    "id": 40,
+    "emoji": "🧭",
+    "title": "Starts With",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 55,
+    "desc": "Return true if string starts with prefix.",
+    "hint": "Use startsWith(prefix).",
+    "code": "function startsWithWord(s, prefix) {\n  // your code here\n}",
+    "tests": [
+      { "i": "startsWithWord(\"telecode\",\"tele\")", "e": "true" },
+      { "i": "startsWithWord(\"mobile\",\"code\")", "e": "false" }
+    ],
+    "validatorCases": [
+      { "args": ["telecode", "tele"], "expected": true },
+      { "args": ["mobile", "code"], "expected": false }
+    ]
+  },
+  {
+    "id": 41,
+    "emoji": "🏁",
+    "title": "Ends With",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 55,
+    "desc": "Return true if string ends with suffix.",
+    "hint": "Use endsWith(suffix).",
+    "code": "function endsWithWord(s, suffix) {\n  // your code here\n}",
+    "tests": [
+      { "i": "endsWithWord(\"telecode\",\"code\")", "e": "true" },
+      { "i": "endsWithWord(\"mobile\",\"mob\")", "e": "false" }
+    ],
+    "validatorCases": [
+      { "args": ["telecode", "code"], "expected": true },
+      { "args": ["mobile", "mob"], "expected": false }
+    ]
+  },
+  {
+    "id": 42,
+    "emoji": "🧵",
+    "title": "Repeat String",
+    "tag": "Strings",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Repeat string s n times.",
+    "hint": "Use s.repeat(n).",
+    "code": "function repeatStr(s, n) {\n  // your code here\n}",
+    "tests": [
+      { "i": "repeatStr(\"ha\",3)", "e": "\"hahaha\"" },
+      { "i": "repeatStr(\"a\",1)", "e": "\"a\"" }
+    ],
+    "validatorCases": [
+      { "args": ["ha", 3], "expected": "hahaha" },
+      { "args": ["a", 1], "expected": "a" }
+    ]
+  },
+  {
+    "id": 43,
+    "emoji": "📌",
+    "title": "Find Index",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Return first index of x in array, or -1.",
+    "hint": "Use indexOf.",
+    "code": "function findIndex(arr, x) {\n  // your code here\n}",
+    "tests": [
+      { "i": "findIndex([4,2,9],2)", "e": "1" },
+      { "i": "findIndex([4,2,9],7)", "e": "-1" }
+    ],
+    "validatorCases": [
+      { "args": [[4, 2, 9], 2], "expected": 1 },
+      { "args": [[4, 2, 9], 7], "expected": -1 }
+    ]
+  },
+  {
+    "id": 44,
+    "emoji": "🥇",
+    "title": "Count Greater Than",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 70,
+    "desc": "Count numbers greater than x in array.",
+    "hint": "Filter and check length.",
+    "code": "function countGreater(arr, x) {\n  // your code here\n}",
+    "tests": [
+      { "i": "countGreater([1,5,8,2],4)", "e": "2" },
+      { "i": "countGreater([1,2,3],5)", "e": "0" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 5, 8, 2], 4], "expected": 2 },
+      { "args": [[1, 2, 3], 5], "expected": 0 }
+    ]
+  },
+  {
+    "id": 45,
+    "emoji": "🧬",
+    "title": "Merge Arrays",
+    "tag": "Arrays",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Return a merged array of a then b.",
+    "hint": "Use spread operator.",
+    "code": "function mergeArrays(a, b) {\n  // your code here\n}",
+    "tests": [
+      { "i": "mergeArrays([1,2],[3,4])", "e": "[1,2,3,4]" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2], [3, 4]], "expected": [1, 2, 3, 4] },
+      { "args": [[], [9]], "expected": [9] }
+    ]
+  },
+  {
+    "id": 46,
+    "emoji": "🧊",
+    "title": "Unique Count",
+    "tag": "Arrays",
+    "difficulty": "medium",
+    "xp": 85,
+    "desc": "Return how many unique numbers are in an array.",
+    "hint": "Set size.",
+    "code": "function uniqueCount(arr) {\n  // your code here\n}",
+    "tests": [
+      { "i": "uniqueCount([1,2,2,3])", "e": "3" },
+      { "i": "uniqueCount([5,5,5])", "e": "1" }
+    ],
+    "validatorCases": [
+      { "args": [[1, 2, 2, 3]], "expected": 3 },
+      { "args": [[5, 5, 5]], "expected": 1 }
+    ]
+  },
+  {
+    "id": 47,
+    "emoji": "🧠",
+    "title": "Title Case Word",
+    "tag": "Strings",
+    "difficulty": "medium",
+    "xp": 90,
+    "desc": "Capitalize first letter and lowercase the rest.",
+    "hint": "Use slice with upper/lower methods.",
+    "code": "function titleWord(s) {\n  // your code here\n}",
+    "tests": [
+      { "i": "titleWord(\"hELLo\")", "e": "\"Hello\"" },
+      { "i": "titleWord(\"a\")", "e": "\"A\"" }
+    ],
+    "validatorCases": [
+      { "args": ["hELLo"], "expected": "Hello" },
+      { "args": ["a"], "expected": "A" }
+    ]
+  },
+  {
+    "id": 48,
+    "emoji": "📐",
+    "title": "Triangle Area",
+    "tag": "JS",
+    "difficulty": "easy",
+    "xp": 55,
+    "desc": "Return area of triangle using (base * height) / 2.",
+    "hint": "Direct formula.",
+    "code": "function triArea(base, height) {\n  // your code here\n}",
+    "tests": [
+      { "i": "triArea(10,4)", "e": "20" },
+      { "i": "triArea(3,2)", "e": "3" }
+    ],
+    "validatorCases": [
+      { "args": [10, 4], "expected": 20 },
+      { "args": [3, 2], "expected": 3 }
+    ]
+  },
+  {
+    "id": 49,
+    "emoji": "🎚️",
+    "title": "In Range",
+    "tag": "Classic",
+    "difficulty": "easy",
+    "xp": 60,
+    "desc": "Return true if n is between min and max (inclusive).",
+    "hint": "n >= min && n <= max",
+    "code": "function inRange(n, min, max) {\n  // your code here\n}",
+    "tests": [
+      { "i": "inRange(5,1,10)", "e": "true" },
+      { "i": "inRange(0,1,10)", "e": "false" }
+    ],
+    "validatorCases": [
+      { "args": [5, 1, 10], "expected": true },
+      { "args": [0, 1, 10], "expected": false }
+    ]
+  },
+  {
+    "id": 50,
+    "emoji": "🧪",
+    "title": "Count Character",
+    "tag": "Strings",
+    "difficulty": "medium",
+    "xp": 95,
+    "desc": "Count how many times character ch appears in string s.",
+    "hint": "Loop chars and increment when equal.",
+    "code": "function countChar(s, ch) {\n  // your code here\n}",
+    "tests": [
+      { "i": "countChar(\"banana\",\"a\")", "e": "3" },
+      { "i": "countChar(\"hello\",\"z\")", "e": "0" }
+    ],
+    "validatorCases": [
+      { "args": ["banana", "a"], "expected": 3 },
+      { "args": ["hello", "z"], "expected": 0 }
+    ]
+  }
+]
